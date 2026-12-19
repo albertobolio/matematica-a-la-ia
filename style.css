@@ -1,0 +1,25 @@
+*{box-sizing:border-box}body{margin:0;background:#08191e;color:#f2eee2;font:17px Arial,sans-serif;--mint:#8fe5d4;--sand:#ffc28c;--muted:#b9cece}button,a,input{cursor:pointer;color:inherit}button{font:inherit;background:none;border:0;padding:0;min-height:44px}button:hover,a:hover{color:var(--sand)}:focus-visible{outline:3px solid var(--sand);outline-offset:3px}
+[data-sc-stage]{position:sticky;top:0;height:100vh;height:100dvh;overflow:hidden;background:radial-gradient(ellipse at 72% 45%,#144047 0,transparent 48%),linear-gradient(115deg,#0b2026,#061419);isolation:isolate}
+header,footer{position:absolute;left:5%;right:5%;display:flex;justify-content:space-between;align-items:center}header{top:4%}a{display:flex;text-decoration:none;align-items:center;gap:12px;letter-spacing:.09em;font-size:15px;font-weight:bold}svg{color:var(--mint)}small{display:block;font-size:11px;font-weight:400;letter-spacing:.32em;margin-top:5px}#motion{font-size:14px;border:1px solid #ffffff45;border-radius:30px;padding:0 18px}
+canvas{position:absolute;inset:0;z-index:-1;width:100%;height:100%}
+article{position:absolute;left:6%;top:49%;transform:translateY(-50%);width:46%}
+#label,footer span,label{font:12px monospace;text-transform:uppercase;letter-spacing:.13em;color:var(--mint)}
+#label:before{content:'';display:inline-block;width:32px;border-top:1px solid;vertical-align:middle;margin-right:12px}
+h1{font:400 min(5.6vw,10vh)/1.02 Georgia,serif;letter-spacing:-.048em;margin:3.9vh 0 2.8vh}
+em{font-weight:400;color:var(--sand)}p{color:#c9dad9;line-height:1.53;max-width:37ch;width:93%;font-size:clamp(16px,1.33vw,22px);margin:0}
+#next{margin-top:4vh;background:var(--mint);color:#092329;padding:0 22px;border-radius:32px;height:52px;font-size:16px;font-weight:bold}#next:hover{background:#b4f6ea}#next:after{content:'›';margin-left:23px;font-size:21px;vertical-align:middle}
+aside{position:absolute;bottom:16%;left:73%;transform:translateX(-50%);text-align:center;white-space:nowrap}#formula{font:italic 24px Georgia,"DejaVu Serif",serif;letter-spacing:.025em}label{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--muted);height:44px}input{width:145px;accent-color:var(--sand);height:30px}output{width:4ch;letter-spacing:0}
+footer{bottom:3%;border-top:1px solid #ffffff38;padding-top:1vh}footer span{color:var(--muted);font-size:11px}nav{display:flex;gap:0}nav button+button{margin-left:3.2vw}nav button{position:relative;color:var(--muted);font-size:15px}nav [aria-current]{color:var(--mint)}nav [aria-current]:before{content:'';position:absolute;top:calc(-1vh - 2px);width:100%;border-top:3px solid;left:0}
+@media(max-aspect-ratio: 1/1){
+[data-sc-stage]{background:radial-gradient(ellipse at 50% 59%,#154047,transparent 45%),#091d23}
+header{top:1.6%}a{gap:6px;font-size:12px}svg{width:34px}small{font-size:9px}#motion{padding:0 11px;font-size:13px}
+article{top:10%;left:5%;width:90%;transform:none}#label{font-size:10px}
+h1{font-size:min(9.1vw,4.8vh);font-size:min(9.1vw,4.8dvh);line-height:1;margin:1.2vh 0;margin:1.2dvh 0}br{display:none}p{font-size:clamp(14px,1.9vh,19px);font-size:clamp(14px,1.9dvh,19px);width:100%;line-height:1.28;max-width:48ch}
+#next{display:none}aside{left:50%;bottom:9%}#formula{font-size:20px}footer{bottom:1%;padding-top:0}footer span{display:none}nav{width:100%;justify-content:space-between;gap:0}nav button+button{margin:0}nav button{font-size:14px}nav [aria-current]:before{top:-2px}
+}
+@media(max-height:540px) and (orientation:landscape){header{top:1%}svg{width:32px}a{font-size:12px}small{font-size:9px}h1{font-size:7vh;margin:2vh 0}p{font-size:14px;line-height:1.25}#next,footer span{display:none}footer{bottom:0}aside{bottom:13%}#formula{font-size:17px}label{height:30px}article{top:51%}}
+
+@media(max-width:380px) and (orientation:portrait){p{font-size:14px}#formula{font-size:17px}nav button{font-size:13px}}
+@media(max-height:700px) and (orientation:portrait){article{top:11%}h1{font-size:4.45vh}aside{bottom:8%}}
+@media(max-height:590px) and (orientation:portrait){#label{display:none}h1{font-size:4vh}p{font-size:13px}}
+#formula{font-variant-numeric:tabular-nums}
